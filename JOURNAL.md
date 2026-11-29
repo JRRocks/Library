@@ -15,6 +15,22 @@
 
 ---
 
+## 2026-11-29 — [library] Mise en service de la passe du 2026-11-26
+
+- **Type** : transverse
+- **Agent** : Claude
+- **Quoi** : accord de l'utilisateur : « Oui, mets en service ». `main` avancé en avance rapide
+  de `c418ef6` à `0f9c179` (la branche `ccr-0190ac9b-h36zmh`), sans fusion par GitHub. Library
+  du PC mise à jour et réinstallée.
+- **Preuve / vérification** : `git ls-remote` donne `0f9c179` pour `main`. Installation réelle
+  sous Git Bash : 16 skills chez Claude (`master` et `copie-recente` posés, plus de
+  `master-dev`), 15 chez Antigravity ; les règles communes posées chez les deux contiennent le
+  § 12 ; le `CLAUDE.md` personnel, comparé à une copie prise juste avant, ne change que dans la
+  partie de la Library. Les nouveaux skills apparaissent dans la session qui a fait
+  l'installation. Pas vérifié : une session neuve, et le second PC.
+- **Apps à prévenir** : les sessions déjà ouvertes gardent l'ancienne version jusqu'à leur
+  redémarrage ; le second PC reçoit la mise à jour à sa prochaine réinstallation.
+
 ## 2026-11-26 — [socle][skills][library] Passe sur les sessions depuis le 2026-11-09 : règles, skills, `master` et `copie-recente` en service
 
 - **Type** : transverse
