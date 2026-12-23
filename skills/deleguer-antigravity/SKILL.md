@@ -33,14 +33,10 @@ constats et pièges : `~/.claude/library/docs/methodes/pont-antigravity.md`.
    `--code <nom>` pour modifier, compiler et tester, sur la branche `antigravity/<nom>`.
 4. **Le rôle** (`--role`) : relecteur, second avis, codeur, architecte, sous-traitant. Il se
    choisit selon la tâche, les forfaits et les modèles du moment (D-01).
-5. **Le modèle** (`--modele` ; la liste : `confier.sh --modeles`) :
-
-| Besoin | Modèle |
-|---|---|
-| Relecture, second avis, code, la plupart des tâches | `gemini-4-hydrogen-high` (celui d'Antigravity aujourd'hui) |
-| Architecture, problème difficile | `gemini-4-hydrogen-xhigh` |
-| Question simple, tri, résumé, essai | `gemini-3.8-flash-medium` |
-| Modèles Claude proposés par Antigravity | à éviter : retirés le 2026-11-30 |
+5. **Le modèle** : sans `--modele`, le script prend celui d'Antigravity ; c'est le bon choix pour la
+   plupart des tâches. Pour une architecture ou un problème difficile, prends-en un plus fort, et pour
+   un tri, un résumé ou un essai, un plus léger, avec `--modele`, dans la liste que donne
+   `confier.sh --modeles`.
 
 ## 3. Lancer
 

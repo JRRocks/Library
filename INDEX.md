@@ -356,7 +356,7 @@ Accord de l'utilisateur le 2026-11-09 (`mode-silencieux`, `revue-langages` et `r
 
 | Skill | Ce qu'il fait | D'où vient le besoin |
 |---|---|---|
-| [`mode-silencieux`](skills/mode-silencieux/SKILL.md) | Aucun texte pendant le travail ; seulement une question qui bloque, un choix à valider, le résultat final. Forme du message final | Demande de l'utilisateur le 2026-11-09 |
+| [`mode-silencieux`](skills/mode-silencieux/SKILL.md) | Presque aucun texte pendant le travail (un constat qui change la suite, un changement de plan, une attente longue) ; sinon une question qui bloque, un choix à valider, le résultat final. Forme du message final | Demande de l'utilisateur le 2026-11-09 |
 | [`livraison`](skills/livraison/SKILL.md) | Finir un changement par un fichier ou un lien installable : vérifications, version nouvelle, compilation, remise, signature inchangée, privé d'abord pour une app en service | La règle la plus répétée : six `CLAUDE.md` en portent une variante |
 | [`apercu-avant-code`](skills/apercu-avant-code/SKILL.md) | Aperçu avant et après, variantes nommées, accord explicite avant de coder ce qui se voit ; rendu réel montré ensuite | ToolMap (2026-10-18), cinq variantes dans ToolMap et SuivieMAT (2026-10-26) |
 | [`memoire-projet`](skills/memoire-projet/SKILL.md) | Lire la mémoire du projet au début, la tenir à la fin ; une information à un seul endroit ; `CLAUDE.md` court | Chaque projet a sa disposition ; des faits recopiés se contredisent |

@@ -31,7 +31,7 @@ Les consignes du projet disent **par quel canal** livrer. Ce skill donne l'ordre
 
 ## 4. Remettre le fichier ou le lien
 
-Par le canal du projet. Les quatre qui existent :
+Par le canal du projet. Ceux qui existent :
 
 | Canal | Ce que tu donnes |
 |---|---|

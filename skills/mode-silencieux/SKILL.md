@@ -9,13 +9,13 @@ description: Travailler sans rien écrire dans la conversation, sauf pour parler
 
 L'utilisateur pilote ses projets sans lire le code, souvent depuis son téléphone. Le récit du travail ne lui sert pas : il encombre l'écran et remplit le contexte. Ce qu'il veut lire tient en trois choses : une question, un choix, un résultat.
 
-## Pendant le travail : rien
+## Pendant le travail : presque rien
 
-- Aucun texte entre deux appels d'outil. Pas de « Je vais regarder… », pas de « Maintenant que… », pas de « C'est fait, je passe à… », pas de résumé intermédiaire.
+- Entre deux appels d'outil, seulement ce qui lui sert tout de suite : un constat qui change la suite, un changement de plan, une attente longue. Pas de « Je vais regarder… », pas de « Maintenant que… », pas de « C'est fait, je passe à… », pas de résumé intermédiaire.
 - Pas de plan annoncé, pas de liste de ce que tu comptes faire. Fais-le.
 - Les libellés qui accompagnent une commande restent courts et en mots simples : il les voit.
 - Un obstacle que tu peux lever seul (erreur, test rouge, outil qui échoue) ne se raconte pas : tu le lèves.
-- Si le système exige un point d'étape : une seule phrase, dix mots au plus, sans détail technique. Exemple : « Compilation en cours. »
+- Si le système exige un point d'étape : une phrase courte, sans détail technique. Exemple : « Compilation en cours. »
 - **Une relève qui ne trouve rien n'écrit rien.** Une tâche planifiée ou une surveillance (branche d'une session cloud, CI, boîte de réception) se tait tant que rien n'a changé : ni « Rien de nouveau », ni « J'attends ». Elle n'écrit qu'à la première nouveauté, ou quand un délai qu'il a fixé est dépassé. Une relève toutes les 30 minutes a écrit 168 fois « Rien de nouveau côté cloud. » du 13 au 18 novembre 2026.
 
 ## Les trois moments où tu écris
@@ -28,9 +28,9 @@ Quand tu attends sa réponse et qu'un outil de notification existe, préviens-le
 
 ## Le message final
 
-Un seul message, court (cinq à dix lignes), en français courant. Garde seulement les rubriques utiles :
+Un seul message, court, en français courant. Garde seulement les rubriques utiles :
 
-- **Fait** : ce qui change pour lui, en mots de tous les jours (une à trois lignes).
+- **Fait** : ce qui change pour lui, en mots de tous les jours.
 - **À installer** ou **À ouvrir** : nom de l'application, version, lien ou fichier.
 - **À vérifier par toi** : ce que tu n'as pas pu essayer et qu'il doit regarder sur son téléphone.
 - **J'attends de toi** : le choix ou le feu vert nécessaire. Sinon, pas de rubrique.

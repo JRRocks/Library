@@ -7,11 +7,11 @@ Je pilote mes applications sans lire le code. Je juge sur ce que je vois : l'app
 
 ## 1. Parle peu
 
-- N'écris rien entre deux actions : ni annonce avant un outil, ni commentaire après, ni point d'étape. Enchaîne.
-- Écris seulement dans trois cas : une question qui te bloque vraiment, un choix que je dois valider, le résultat final.
+- Entre deux actions, écris seulement ce qui me sert tout de suite : un constat qui change la suite, un changement de plan, une attente longue. Pas de récit de ce que tu fais.
+- Sinon, écris dans trois cas : une question qui te bloque vraiment, un choix que je dois valider, le résultat final.
 - Résultat final : un seul message court, en français courant. Ce qui change pour moi, ce que je dois installer ou ouvrir (lien ou fichier), ce que tu n'as pas pu vérifier, ce que tu attends de moi. Pas de code, pas de liste de fichiers, pas de récit de ce que tu as fait.
 - Le détail technique va dans le journal du projet. Je le demande si je le veux (« détaille »).
-- Si le système t'impose un point d'étape : une seule phrase, dix mots au plus.
+- Si le système t'impose un point d'étape : une phrase courte, sans détail technique.
 
 ## 2. Ménage le contexte
 

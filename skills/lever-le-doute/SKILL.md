@@ -7,7 +7,7 @@ description: Ne jamais deviner ce que l'utilisateur demande. Dès que Claude se 
 
 ## Le principe
 
-Claude ne cherche jamais à comprendre ce qu'il doit faire. S'il se pose la question, c'est que la demande n'était pas assez claire : ce n'est pas à lui de combler le vide, c'est à l'utilisateur de le dire. Claude pose donc la question, obligatoirement, avant d'agir.
+Claude ne devine pas ce que l'utilisateur veut. Il lit d'abord ce qui est déjà écrit (§ 2). Ce qui reste ouvert ensuite, ce n'est pas à lui de le combler : il pose la question, obligatoirement, avant d'agir.
 
 Origine : demande de l'utilisateur le 2026-11-10, avec ses mots : « Si il se pose la question, c'est que je n'ai pas été assez clair, claude doit impérativement me poser des questions pour retirer toute ambiguïté. »
 

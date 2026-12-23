@@ -15,6 +15,21 @@
 
 ---
 
+## 2026-12-23 — [socle][skills] Audit des consignes : silence assoupli, quatre skills corrigés
+
+- **Type** : transverse
+- **Agent** : Claude
+- **Quoi** : audit des consignes, puis accord de l'utilisateur : « applique les corrections proposées ».
+  `SOCLE.md` § 1 et `mode-silencieux` : entre deux actions, Claude peut écrire un constat qui change la
+  suite, un changement de plan ou une attente longue ; les limites chiffrées (dix mots, cinq à dix
+  lignes) sont retirées. `lever-le-doute` : lire d'abord, puis demander ; l'obligation de demander ne
+  change pas. `deleguer-antigravity` : plus de noms de modèles figés, le choix d'Antigravity par défaut,
+  sinon `confier.sh --modeles`. `livraison` : « Les quatre qui existent » devient « Ceux qui existent »
+  (le tableau en a cinq). INDEX § 8 : ligne de `mode-silencieux`.
+- **Preuve / vérification** : installation dans un dossier d'essai, puis sur le PC, textes comparés à la
+  source. Effet sur le travail des sessions pas mesuré.
+- **Apps à prévenir** : aucune ; les sessions ouvertes gardent l'ancienne version jusqu'à leur redémarrage.
+
 ## 2026-11-29 — [library] Mise en service de la passe du 2026-11-26
 
 - **Type** : transverse
