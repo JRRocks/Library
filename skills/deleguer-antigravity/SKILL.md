@@ -49,7 +49,7 @@ bash $L/confier.sh --code <nom> --suite <conversation> --projet $P <suite.txt>
 bash $L/confier.sh --retirer <nom> --projet $P
 ```
 
-- En arrière-plan : 2 à 5 minutes en général, 20 au plus (`--delai`). D'ici la fin, ni fichier ni
+- En arrière-plan : 2 à 5 minutes en général, 20 au plus (`--delai`, en secondes : 1200 par défaut). D'ici la fin, ni fichier ni
   `git fetch` dans le projet (avant ou après) : le compte rendu y verrait une écriture d'Antigravity.
 - Le script pose seul les garde-fous : copie du projet (jamais le dossier lui-même), bac à sable
   sans réseau, règles de cette session, transports git coupés, date et interdits en tête de la

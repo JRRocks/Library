@@ -1,6 +1,6 @@
 ---
 name: revue-langages
-description: Passer un projet en revue, domaine par domaine (interface et graphisme, moteur de calcul, fichiers, base de données, réseau, sécurité), pour dire si le langage utilisé est le plus efficace et le plus robuste, et proposer un changement là où il se justifie - application hybride comprise, par exemple un moteur Rust sous une interface Kotlin. À utiliser quand l'utilisateur dit « revue des langages », « est-ce le bon langage », « moteur Rust », « passe en Rust », « rends l'application plus rapide » ou « plus robuste », avant d'écrire un moteur lourd, et au démarrage d'un projet pour choisir le langage de chaque domaine. Propose, ne réécrit rien sans accord.
+description: Dire, domaine par domaine (interface, calcul, fichiers, base, réseau, sécurité), si le langage d'un projet est le plus efficace et le plus robuste, et proposer un changement là où il se justifie. Propose, ne réécrit rien sans accord. À utiliser quand l'utilisateur s'interroge sur le langage ou veut une application plus rapide ou plus robuste, avant d'écrire un moteur lourd, et au démarrage d'un projet.
 ---
 
 # Revue des langages, domaine par domaine

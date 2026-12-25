@@ -38,6 +38,7 @@ Chaque projet a sa disposition : suis-la, n'en invente pas une seconde. Le `CLAU
 
   ```markdown
   ## AAAA-MM-JJ · <titre écrit pour l'utilisateur>
+  - Agent : <Claude ou Antigravity>
   - Branche et commit :
   - Objectif :
   - Réalisé :

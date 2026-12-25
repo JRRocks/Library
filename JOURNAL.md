@@ -15,6 +15,43 @@
 
 ---
 
+## 2026-12-25 — [skills] Second audit des consignes : dix corrections, et les retouches du 24 décembre reprises
+
+- **Type** : transverse
+- **Agent** : Claude
+- **Quoi** : audit des consignes pour Claude Opus 5.6, puis accord de l'utilisateur : « Applique les
+  corrections proposées dans la Library ». `mode-silencieux` : la description et le titre des « trois
+  moments » s'accordent avec `SOCLE.md` § 1 ; le plan va dans la liste des tâches, et une phrase annonce
+  un travail long. `master` : ce qui tient en quelques gestes se fait sans lancer de session ; il ne code
+  toujours dans aucune application. `memoire-projet` : ligne « Agent » dans le gabarit du journal
+  (`SOCLE.md` § 6). `deleguer-antigravity` : `--delai` se donne en secondes. Citations et incidents datés
+  retirés de cinq règles, conservés ici :
+  - `apercu-avant-code` (audit sans refonte), 2026-11-14 : « pourquoi tu refait tout mes UI/UX ? La
+    consigne au tout début était seulement de faire un audit » ;
+  - `cadrage` (page à cocher), 2026-11-13 : « Crée-moi un artefact pour les propositions avec des choix
+    cliquables qui génèrent un texte automatiquement à copier-coller » ; huit séries de choix sont
+    revenues ainsi ;
+  - `livraison` (APK de release), 2026-11-10 : « tout release ce fait en APK native, les debug seront
+    uniquement durant la conception » ;
+  - `master` (une seule session parle) : « Tu es le master session, c'est à toi de communiquer avec moi »
+    (ToolMap, 2026-11-13) ; « Fait en sorte que je n'ai jamais à aller dans les nested session et que
+    toute communication passe dans ce channel » (Popote, 2026-11-12) ; « On centralise toujours toute
+    communication sur ce channel » (2026-11-13) ; méthode suivie dans quatre projets, jusqu'à neuf jours
+    d'affilée ;
+  - `mode-silencieux` (relève muette) : une relève toutes les 30 minutes a écrit 168 fois « Rien de
+    nouveau côté cloud. » du 13 au 18 novembre 2026 ;
+  - `copie-recente` (miroir vérifié) : méthode suivie à chaque miroir de Popote Compagnie, du 2026-11-22
+    au 2026-11-25 ; `recherche-github` (programme à installer) : contrôle fait ainsi le 2026-11-11 avant
+    une installation, empreinte conforme.
+  Second accord, « Oui, garde-les » : les retouches faites le 2026-12-24 directement dans les skills
+  installés sur le PC, sans passer par la Library, y entrent. `mode-silencieux` : jusqu'à quatre questions
+  par lot au lieu d'une ; descriptions raccourcies de `copie-recente`, `moteurs` et `revue-langages`.
+- **Preuve / vérification** : installation dans un dossier d'essai, textes comparés à la source ;
+  fusion à trois voies pour les retouches, un seul conflit (`master`, phrase des citations). Mise en
+  service par un push en avance rapide, puis installation sur le PC. Effet sur le travail des sessions
+  pas mesuré.
+- **Apps à prévenir** : aucune ; les sessions ouvertes gardent l'ancienne version jusqu'à leur redémarrage.
+
 ## 2026-12-23 — [socle][skills] Audit des consignes : silence assoupli, quatre skills corrigés
 
 - **Type** : transverse

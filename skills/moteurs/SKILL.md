@@ -1,6 +1,6 @@
 ---
 name: moteurs
-description: Chercher dans la Library une brique déjà construite et éprouvée avant d'en écrire une, la reprendre selon sa fiche, puis rapporter comment elle s'est comportée. À utiliser avant de coder un scan (QR, code-barres, OCR, NFC), une mise à jour intégrée de l'application, une sauvegarde sur Google Drive, un paiement par carte, un rapport de plantage, des calculs de soleil et de lune, des exercices avec répétition espacée, et toute fonction qu'une autre application de l'utilisateur possède déjà ; et quand il dit « comme dans l'autre app », « reprends le moteur de » ou « on l'a déjà fait ».
+description: Reprendre une brique déjà construite et éprouvée de la Library au lieu de la réécrire, puis rapporter comment elle s'est comportée. À utiliser avant de coder une fonction qu'une autre application de l'utilisateur possède peut-être déjà (scan, mise à jour intégrée, sauvegarde Drive, paiement, rapport de plantage, calculs solaires, exercices), et quand il renvoie à une autre de ses applications (« comme dans l'autre app »).
 ---
 
 # Reprendre un moteur de la Library

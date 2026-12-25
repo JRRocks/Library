@@ -12,7 +12,7 @@ Un écran codé puis refusé coûte une session. Un aperçu refusé coûte une m
 - **Oui** : tout ce qui se voit ou se touche (écran, menu, bouton, dialogue, icône, couleur, texte affiché, disposition, geste, enchaînement d'écrans).
 - **Non** : logique, performance, tests, documentation sans effet visible ; et tout ce qui ne sert qu'au debug, qui se décide et se fait sans aperçu et sans question.
 - L'utilisateur peut lever la règle pour une demande (« code directement », « tu peux commit dans la foulée ») : cela vaut pour cette demande seulement.
-- **Un audit n'est pas une refonte** : une relecture ou un audit rapporte des constats (où, quoi, la preuve, ce que coûte de laisser tel quel), sans variantes ni écrans refaits qu'il n'a pas demandés. Il l'a reproché le 2026-11-14 : « pourquoi tu refait tout mes UI/UX ? La consigne au tout début était seulement de faire un audit ».
+- **Un audit n'est pas une refonte** : une relecture ou un audit rapporte des constats (où, quoi, la preuve, ce que coûte de laisser tel quel), sans variantes ni écrans refaits qu'il n'a pas demandés.
 
 ## 1. L'aperçu d'abord
 

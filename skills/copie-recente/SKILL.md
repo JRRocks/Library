@@ -1,6 +1,6 @@
 ---
 name: copie-recente
-description: Trouver la copie la plus récente d'un projet qui vit à plusieurs endroits (GitHub et toutes ses branches, miroir Google Drive, dossier du PC), mettre les autres à jour sans rien écraser, puis refaire le miroir Drive et ranger l'APK en fin de travail sur le PC. À utiliser en début de session avant de lire le plan ou de modifier un fichier, avant tout miroir Drive, et quand l'utilisateur dit « mets à jour », « synchronise », « fais le miroir », « récupère le travail de la session cloud » ou « quelle est la dernière version ».
+description: Trouver la copie la plus récente d'un projet (GitHub et toutes ses branches, miroir Google Drive, dossier du PC), mettre les autres à jour sans rien écraser, faire le miroir Drive et ranger l'APK. À utiliser en début de session avant de lire le plan ou de modifier un fichier, avant tout miroir Drive, et quand l'utilisateur parle de synchroniser, de récupérer le travail d'une autre session ou de la dernière version.
 ---
 
 # Partir de la copie la plus récente
@@ -60,7 +60,7 @@ Copy-Item "<apk compilé>" "<lecteur>:\<racine Drive>\<dossier des projets>\APK 
 2. Simulation d'abord : la même commande avec `/L` ne copie rien et liste ce qui changerait. Rien ne doit être plus récent côté Drive ; relève ce que `/MIR` retirerait.
 3. Après la copie, refais la simulation : elle ne doit plus rien trouver à copier. Les `desktop.ini` que Google Drive pose dans chaque dossier restent comptés en « Extras » malgré `/XF` : c'est sans danger. Pour un APK, compare son empreinte SHA-256 à celle de la release GitHub (`gh release view <balise> --json assets`, champ `digest`).
 
-Le message final dit que la fin de l'envoi en ligne par Google Drive n'a pas été vue, sauf si tu l'as vue. Méthode suivie à chaque miroir de Popote Compagnie, du 2026-11-22 au 2026-11-25.
+Le message final dit que la fin de l'envoi en ligne par Google Drive n'a pas été vue, sauf si tu l'as vue.
 - Les APK vont dans `APK release/`, jamais dans le dossier miroir. La version monte à chaque APK, pour qu'aucun n'en écrase un autre.
 - Si le projet a son propre script de miroir, utilise-le : il porte ses garde-fous.
 

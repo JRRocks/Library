@@ -1,6 +1,6 @@
 ---
 name: mode-silencieux
-description: Travailler sans rien écrire dans la conversation, sauf pour parler directement à l'utilisateur (question qui bloque, choix à valider, résultat final). À appliquer dès le début de toute session de développement, et chaque fois que l'utilisateur dit « silence », « arrête d'expliquer », « tu parles trop », « moins de texte », « je n'ai pas besoin de savoir ce que tu fais » ou « fais-le sans commenter ». Donne aussi la forme du message final.
+description: Écrire peu dans la conversation. Pendant le travail, seulement un constat qui change la suite, un changement de plan ou une attente longue ; sinon une question qui bloque, un choix à valider, le résultat final. À appliquer dès le début de toute session de développement, et chaque fois que l'utilisateur dit « silence », « arrête d'expliquer », « tu parles trop », « moins de texte », « je n'ai pas besoin de savoir ce que tu fais » ou « fais-le sans commenter ». Donne aussi la forme du message final.
 ---
 
 # Mode silencieux
@@ -12,15 +12,15 @@ L'utilisateur pilote ses projets sans lire le code, souvent depuis son télépho
 ## Pendant le travail : presque rien
 
 - Entre deux appels d'outil, seulement ce qui lui sert tout de suite : un constat qui change la suite, un changement de plan, une attente longue. Pas de « Je vais regarder… », pas de « Maintenant que… », pas de « C'est fait, je passe à… », pas de résumé intermédiaire.
-- Pas de plan annoncé, pas de liste de ce que tu comptes faire. Fais-le.
+- Le plan va dans la liste des tâches quand l'application en affiche une, pas dans la conversation. Avant un travail long, une phrase dit ce qui commence.
 - Les libellés qui accompagnent une commande restent courts et en mots simples : il les voit.
 - Un obstacle que tu peux lever seul (erreur, test rouge, outil qui échoue) ne se raconte pas : tu le lèves.
 - Si le système exige un point d'étape : une phrase courte, sans détail technique. Exemple : « Compilation en cours. »
-- **Une relève qui ne trouve rien n'écrit rien.** Une tâche planifiée ou une surveillance (branche d'une session cloud, CI, boîte de réception) se tait tant que rien n'a changé : ni « Rien de nouveau », ni « J'attends ». Elle n'écrit qu'à la première nouveauté, ou quand un délai qu'il a fixé est dépassé. Une relève toutes les 30 minutes a écrit 168 fois « Rien de nouveau côté cloud. » du 13 au 18 novembre 2026.
+- **Une relève qui ne trouve rien n'écrit rien.** Une tâche planifiée ou une surveillance (branche d'une session cloud, CI, boîte de réception) se tait tant que rien n'a changé : ni « Rien de nouveau », ni « J'attends ». Elle n'écrit qu'à la première nouveauté, ou quand un délai qu'il a fixé est dépassé.
 
-## Les trois moments où tu écris
+## Les trois autres moments où tu écris
 
-1. **Une question qui bloque vraiment.** La suite dépend de sa réponse et aucun choix raisonnable ne peut être fait à sa place. Une question à la fois, avec des choix à toucher (outil de question s'il existe) et ta recommandation en premier. Pendant qu'il répond, avance sur ce qui ne dépend pas de la réponse.
+1. **Une question qui bloque vraiment.** La suite dépend de sa réponse et aucun choix raisonnable ne peut être fait à sa place. Quatre questions au plus par lot, numérotées, avec des choix à toucher (outil de question s'il existe) et ta recommandation en premier. Pendant qu'il répond, avance sur ce qui ne dépend pas de la réponse.
 2. **Un choix à valider.** Aperçu d'écran, variante, action irréversible ou visible de l'extérieur (publication, suppression, envoi). Montre, puis attends.
 3. **Le résultat final.**
 

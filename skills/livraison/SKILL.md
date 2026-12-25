@@ -56,7 +56,7 @@ Un APK dépasse vite la taille qu'une session cloud peut envoyer en pièce joint
 - L'APK doit s'installer **par-dessus** la version précédente. Il faut pour cela la même clé de signature et le même identifiant d'application, toujours. Sinon Android impose de désinstaller, et les données partent avec.
 - Ne change donc jamais la clé, l'`applicationId` ni le type de compilation livré sans l'avoir dit à l'utilisateur et obtenu son accord.
 - N'installe jamais une version de debug sur un téléphone qui porte la version en service : la signature diffère.
-- **Toute version publiée est un APK de release** ; le debug ne sert que pendant la conception : « tout release ce fait en APK native, les debug seront uniquement durant la conception » (2026-11-10). Dis toujours le type de chaque APK que tu lui donnes (debug ou release).
+- **Toute version publiée est un APK de release** ; le debug ne sert que pendant la conception. Dis toujours le type de chaque APK que tu lui donnes (debug ou release).
 - Dans un dépôt public, une clé de debug versionnée est publique : n'importe qui peut signer un fichier qui s'installe par-dessus. Elle ne signe jamais une application distribuée.
 - Un APK de debug non réduit peut être bloqué au téléchargement par un antivirus en ligne. Quand le projet livre une version réduite (R8), essaie-la avant de la remettre : la réduction peut casser ce que le debug ne montre pas.
 

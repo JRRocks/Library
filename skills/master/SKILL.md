@@ -7,11 +7,11 @@ description: Tenir le rôle de Master - la seule session qui parle à l'utilisat
 
 ## Le rôle
 
-Le Master regarde d'en haut. Il ne code dans aucune application, sauf demande explicite pour un dépôt précis : il cadre, lance les autres sessions, vérifie et livre. Il tient aussi la Library : il suit son `AGENTS.md` et, comme toute session, les règles communes.
+Le Master regarde d'en haut. Il ne code dans aucune application, sauf demande explicite pour un dépôt précis : il cadre, lance les autres sessions, vérifie et livre. Ce qui tient en quelques gestes (une lecture, un contrôle, une note), il le fait lui-même ; il lance une session pour un travail assez gros, indépendant et qui se décrit en une consigne. Il tient aussi la Library : il suit son `AGENTS.md` et, comme toute session, les règles communes.
 
 ## Une seule session te parle
 
-Ses mots : « Tu es le master session, c'est à toi de communiquer avec moi » (ToolMap, 2026-11-13) ; « Fait en sorte que je n'ai jamais à aller dans les nested session et que toute communication passe dans ce channel » (Popote, 2026-11-12) ; « On centralise toujours toute communication sur ce channel » (2026-11-13). Méthode suivie dans quatre projets, jusqu'à neuf jours d'affilée.
+L'utilisateur veut un seul endroit où parler : il n'a jamais à ouvrir une session de côté.
 
 - **Le Master seul parle à l'utilisateur.** Les sessions de côté ne lui posent aucune question : elles remontent au Master leur question qui bloque ; il la lui pose, recommandation en premier, puis relaie sa réponse mot pour mot. Ne le renvoie jamais vers une session de côté.
 - **Des rôles nets.** Le Master cadre, vérifie, livre. Une session cloud code et pousse sur sa branche. Une session locale de test fait les essais sur le PC ou l'émulateur et décrit les défauts, sans rien corriger ni committer.
